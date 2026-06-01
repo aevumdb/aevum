@@ -27,7 +27,7 @@ jobs:
         sudo apt-get install -y cmake build-essential clang-tools clang-format cargo rustfmt ninja-build ccache
 
     - name: Configure ccache
-      uses: actions/cache@v4 # Using stable v4 release for action cache
+      uses: actions/cache@v5 # Using stable v4 release for action cache
       with:
         path: ~/.ccache
         key: ${{ runner.os }}-ccache-${{ github.sha }}

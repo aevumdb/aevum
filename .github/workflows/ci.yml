@@ -17,7 +17,7 @@ jobs:
 
     steps:
     - name: Checkout repository
-      uses: actions/checkout@v4 # Using stable v4 release
+      uses: actions/checkout@v6 # Using stable v4 release
       with:
         submodules: recursive
 
